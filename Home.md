@@ -14,7 +14,7 @@ Welcome to the Mattar wiki!
 <tbody>
 <tr>
 <td rowspan="6" valign="top">Mattars</td>
-<td>GET statuses/show <br/> GET statuses/lookup</td>
+<td>GET statuses/show/:id <br/> GET statuses/lookup</td>
 </tr>
 <tr>
 <td>POST statuses/update <br/> POST statuses/destroy/:id</td>
