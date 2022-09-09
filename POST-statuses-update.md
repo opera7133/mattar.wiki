@@ -17,6 +17,7 @@ curl -X POST -H "Content-Type: application/json" -d '{"message":"New Mattar!", "
   "id":"cl7uaincm001009jna889c4x0",
   "message":"テスト",
   "source":"Mattar Web Client",
+  "ip":"x.x.x.x",
   "userId":"wamosc",
   "isRemattar":false,
   "createdAt":"2022-09-09T09:42:53.878Z"
