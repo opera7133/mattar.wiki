@@ -1,7 +1,7 @@
 Welcome to the Mattar wiki!
 
 ## Getting Started
-- Get API token and API secret
+- [[Get API token and API secret | Getting Started]]
 
 ## API Endpoints
 <table>
