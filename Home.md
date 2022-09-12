@@ -46,7 +46,7 @@ Welcome to the Mattar wiki!
 </tr>
 <tr>
 <td rowspan="6" valign="top">Others</td>
-<td>[[POST developer/verify]]]</td>
+<td>[[POST developer/verify]]</td>
 </tr>
 </tbody>
 </table>
