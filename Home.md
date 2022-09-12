@@ -44,5 +44,9 @@ Welcome to the Mattar wiki!
 <tr>
 <td>[[GET account/archive]] <br/> [[POST account/update_profile]]</td>
 </tr>
+<tr>
+<td rowspan="6" valign="top">Others</td>
+<td>[[POST developer/verify]]]</td>
+</tr>
 </tbody>
 </table>
